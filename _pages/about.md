@@ -16,6 +16,7 @@ redirect_from:
 <h2><svg class="section-icon" width="20" height="20" aria-hidden="true"><use href="#icon-news"></use></svg><span class="section-heading-text">News</span></h2>
 <div class="news-frame">
 <ul class="news-list">
+<li><strong>2026.11</strong> — One survey paper was accepted by TMLR 2026.</li>
 <li><strong>2026.05</strong> — <a href="https://arxiv.org/abs/2604.02322">Batched Contextual Reinforcement</a> was accepted by ICML 2026.</li>
 <li><strong>2025.11</strong> — <a href="https://ma-hongbo.github.io/StyleTailor.github.io/">StyleTailor</a> was accepted by AAAI 2026 as an Oral presentation (Top 4.5%).</li>
 <li><strong>2025.05</strong> — One paper was accepted by ICML 2025.</li>
@@ -55,7 +56,7 @@ redirect_from:
 <p class="publication-title">Batched Contextual Reinforcement II: Does RLVR Need Long Rollout Windows?</p>
 <p class="publication-authors">Bangji Yang*, <span class="author-me">Hongbo Ma*</span>, Ruihan Liu, Jiajun Fan, Xi Zhu, Ge Liu</p>
 <p class="publication-venue">Under Review</p>
-<div class="publication-links"></div>
+<div class="publication-links"><a href="https://arxiv.org/pdf/2610.22887">Paper</a></div>
 </div>
 </li>
 <li class="publication-item">
@@ -64,7 +65,7 @@ redirect_from:
 <p class="publication-title">S<sup>3</sup>: Spectral Null-Space Swap Makes Reasoning Models Efficient</p>
 <p class="publication-authors"><span class="author-me">Hongbo Ma*</span>, Sansheng Cao*, Jiajun Fan, Bangji Yang, Ge Liu</p>
 <p class="publication-venue">Under Review</p>
-<div class="publication-links"><a href="https://arxiv.org/pdf/2609.37976">Paper</a></div>
+<div class="publication-links"><a href="https://arxiv.org/pdf/2609.37976">Paper</a> <a href="https://ma-hongbo.github.io/Spectral-Null-Space-Swap.github.io/">Project</a> <a href="https://github.com/Ma-Hongbo/Spectral-Null-Space-Swap">Code</a></div></div>
 </div>
 </li>
 <li class="publication-item">
@@ -202,8 +203,9 @@ redirect_from:
 <section id="talks">
 <h2><svg class="section-icon" width="20" height="20" aria-hidden="true"><use href="#icon-talks"></use></svg><span class="section-heading-text">Invited Talks</span></h2>
 <ul class="inline-list">
-<li><strong>2026.10.18</strong> — I gave a talk titled “Interpretable Analysis of LLM Weight Space and Training-Free Capability Unlocking” at <a href="https://mp.weixin.qq.com/s/6cozI3-LGUl1CpiASzJA6g">Xinya College Colloquium No. 109</a>.</li>
-<li><strong>2026.05.17</strong> — I gave a talk titled “Optimizing LLM Reasoning Efficiency with Reinforcement Learning” at <a href="https://mp.weixin.qq.com/s/HlbdpV00H-Ng3x-GAsvc8Q">Xinya College Colloquium No. 105</a>.</li>
+<li><strong>2026.10.18</strong> — I gave a talk titled “Interpretable Analysis of LLM Weight Space and Training-Free Capability Unlocking” at <a href="https://mp.weixin.qq.com/s/6cozI3-LGUl1CpiASzJA6g">Xinya College Colloquium No. 109</a>, Tsinghua University.</li>
+<li><strong>2026.05.22</strong> — I gave a talk titled “AI Agents and Vibe Coding” at <a href="https://mp.weixin.qq.com/s/A6eEEmI8umrCzKYKpKksQg">Liaoyuan Salon No. 151</a>, hosted by the Tsinghua University Student Science and Technology Association.</li>
+<li><strong>2026.05.17</strong> — I gave a talk titled “Optimizing LLM Reasoning Efficiency with Reinforcement Learning” at <a href="https://mp.weixin.qq.com/s/HlbdpV00H-Ng3x-GAsvc8Q">Xinya College Colloquium No. 105</a>, Tsinghua University.</li>
 </ul>
 </section>
 

@@ -76,7 +76,7 @@ redirect_from:
 <p class="publication-title">S<sup>3</sup>: Spectral Null-Space Swap Makes Reasoning Models Efficient</p>
 <p class="publication-authors"><span class="author-me">Hongbo Ma*</span>, Sansheng Cao*, Jiajun Fan, Bangji Yang, Ge Liu</p>
 <p class="publication-venue">Under Review</p>
-<div class="publication-links"><a href="https://arxiv.org/pdf/2609.37976">Paper</a> <a href="https://ma-hongbo.github.io/Spectral-Null-Space-Swap.github.io/">Project</a> <a href="https://github.com/Ma-Hongbo/Spectral-Null-Space-Swap">Code</a></div></div>
+<div class="publication-links"><a href="https://arxiv.org/pdf/2609.37976">Paper</a> <a href="https://ma-hongbo.github.io/Spectral-Null-Space-Swap.github.io/">Project</a> <a href="https://github.com/Ma-Hongbo/Spectral-Null-Space-Swap">Code</a></div>
 </div>
 </li>
 <li class="publication-item">

@@ -16,8 +16,7 @@ redirect_from:
 <h2><svg class="section-icon" width="20" height="20" aria-hidden="true"><use href="#icon-news"></use></svg><span class="section-heading-text">News</span></h2>
 <div class="news-frame">
 <ul class="news-list">
-<li><strong>2026.12</strong> — <a href="https://halley-lab.github.io/3d-coding/">3D Coding</a> ranked #1 on <a href="https://huggingface.co/papers/date/2026-12-11">Hugging Face Daily Papers</a> on Dec 11 and became the #1 most-read Computer Graphics paper on <a href="https://www.alphaxiv.org/en/abs/2612.17181">alphaXiv</a> in December.</li>
-<li><strong>2026.12</strong> — One paper was accepted by ICLR 2027.</li>
+<li><strong>2026.12</strong> — <a href="https://halley-lab.github.io/3d-coding/">3D Coding</a> ranked #1 on <a href="https://huggingface.co/papers/date/2026-12-11">Hugging Face Daily Papers</a> on Dec 11, 2026 and became the #2 most-read Computer Graphics paper on <a href="https://www.alphaxiv.org/en/abs/2612.17181">alphaXiv</a> in December, 2026.</li>
 <li><strong>2026.12</strong> — One paper was accepted by ICLR 2027.</li>
 <li><strong>2026.11</strong> — One survey paper was accepted by TMLR 2026.</li>
 <li><strong>2026.05</strong> — <a href="https://arxiv.org/abs/2604.02322">Batched Contextual Reinforcement</a> was accepted by ICML 2026.</li>
@@ -53,7 +52,7 @@ redirect_from:
 <div class="publication-links"><a href="https://arxiv.org/pdf/2612.17181">Paper</a> <a href="https://halley-lab.github.io/3d-coding/">Project</a> <a href="https://github.com/Halley-Lab/Awesome-3D-Coding">Code</a> <a href="https://huggingface.co/papers/2612.17181">Hugging Face</a></div>
 </div>
 </li>
-<li class="publication-item">
+<!-- <li class="publication-item">
 <img alt="Figures and tables from Constraint-First Reasoning: A Training-Free Protocol for Exploiting Answer-Space Constraints in Mathematical Problem Solving" class="publication-image" loading="lazy" src="/images/publications/Constraint-First%20Reasoning.png"/>
 <div>
 <p class="publication-title">Constraint-First Reasoning: A Training-Free Protocol for Exploiting Answer-Space Constraints in Mathematical Problem Solving</p>
@@ -61,7 +60,7 @@ redirect_from:
 <p class="publication-venue">Under Review</p>
 <div class="publication-links"><a href="https://arxiv.org/pdf/2608.05254">Paper</a></div>
 </div>
-</li>
+</li> -->
 <li class="publication-item">
 <img alt="Figures and tables from Batched Contextual Reinforcement II: Does RLVR Need Long Rollout Windows?" class="publication-image" loading="lazy" src="/images/publications/Does%20RLVR%20Need%20Long%20Rollout%20Windows.png"/>
 <div>
@@ -133,7 +132,7 @@ redirect_from:
 <div>
 <p class="publication-title">How Much Can Language Models Gain from Test-Time Computation?</p>
 <p class="publication-authors">Bangji Yang, Jingyuan Li, Jiajun Fan, Yi Evie Zhang, Ruihan Guo, <span class="author-me">Hongbo Ma</span>, Neil He, Chumeng Liang, Qinglong Zheng, Zhanghan Ni, Ge Liu</p>
-<p class="publication-venue">Under Review</p>
+<p class="publication-venue">ICLR 2027</p>
 <div class="publication-links"><a href="https://arxiv.org/pdf/2610.01110">Paper</a></div>
 </div>
 </li>

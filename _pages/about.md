@@ -16,6 +16,9 @@ redirect_from:
 <h2><svg class="section-icon" width="20" height="20" aria-hidden="true"><use href="#icon-news"></use></svg><span class="section-heading-text">News</span></h2>
 <div class="news-frame">
 <ul class="news-list">
+<li><strong>2026.12</strong> — <a href="https://halley-lab.github.io/3d-coding/">3D Coding</a> ranked #1 on <a href="https://huggingface.co/papers/date/2026-12-11">Hugging Face Daily Papers</a> on Dec 11 and became the #1 most-read Computer Graphics paper on <a href="https://www.alphaxiv.org/en/abs/2612.17181">alphaXiv</a> in December.</li>
+<li><strong>2026.12</strong> — One paper was accepted by ICLR 2027.</li>
+<li><strong>2026.12</strong> — One paper was accepted by ICLR 2027.</li>
 <li><strong>2026.11</strong> — One survey paper was accepted by TMLR 2026.</li>
 <li><strong>2026.05</strong> — <a href="https://arxiv.org/abs/2604.02322">Batched Contextual Reinforcement</a> was accepted by ICML 2026.</li>
 <li><strong>2025.11</strong> — <a href="https://ma-hongbo.github.io/StyleTailor.github.io/">StyleTailor</a> was accepted by AAAI 2026 as an Oral presentation (Top 4.5%).</li>
@@ -41,6 +44,15 @@ redirect_from:
 <div id="pub-panel-2026" class="publication-year-panel publication-groups" role="tabpanel" aria-labelledby="pub-tab-2026" tabindex="0">
 <h3 class="publication-group-heading">Major Author</h3>
 <ol class="publication-list">
+<li class="publication-item">
+<img alt="Figures from 3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications" class="publication-image" loading="lazy" src="/images/publications/3D%20Coding.png"/>
+<div>
+<p class="publication-title">3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications</p>
+<p class="publication-authors">Junwei He*, <span class="author-me">Hongbo Ma*</span>, Qinfeng Xiao*, Jiakui Hu*, Heyuan Li*, Xiangchen Yin*, Meng Luo, Runyi Yang, Liaoyuan Fan, Yapeng Mi, Song Wang, Yanjun Zhao, Yuanhao Su, Xiao Cui, Jie Huang, Zhe Cao, Dubing Chen, Sibo Wang, Shuangkang Fang, Guanting Dong, Guanyu Jiang, Rui Huang, Yiwu Zhong, Yanye Lu, Xiaoguang Han, Chenfanfu Jiang, Hao Zhang, Peter Wonka, Yizhou Yu, Houqiang Li, Ping Luo, Marc Pollefeys, Luc Van Gool</p>
+<p class="publication-venue">Under Review</p>
+<div class="publication-links"><a href="https://arxiv.org/pdf/2612.17181">Paper</a> <a href="https://halley-lab.github.io/3d-coding/">Project</a> <a href="https://github.com/Halley-Lab/Awesome-3D-Coding">Code</a> <a href="https://huggingface.co/papers/2612.17181">Hugging Face</a></div>
+</div>
+</li>
 <li class="publication-item">
 <img alt="Figures and tables from Constraint-First Reasoning: A Training-Free Protocol for Exploiting Answer-Space Constraints in Mathematical Problem Solving" class="publication-image" loading="lazy" src="/images/publications/Constraint-First%20Reasoning.png"/>
 <div>

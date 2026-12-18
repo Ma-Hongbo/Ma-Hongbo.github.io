@@ -132,7 +132,7 @@ redirect_from:
 <div>
 <p class="publication-title">How Much Can Language Models Gain from Test-Time Computation?</p>
 <p class="publication-authors">Bangji Yang, Jingyuan Li, Jiajun Fan, Yi Evie Zhang, Ruihan Guo, <span class="author-me">Hongbo Ma</span>, Neil He, Chumeng Liang, Qinglong Zheng, Zhanghan Ni, Ge Liu</p>
-<p class="publication-venue">ICLR 2027</p>
+<p class="publication-venue">ICLR 2027 Poster</p>
 <div class="publication-links"><a href="https://arxiv.org/pdf/2610.01110">Paper</a></div>
 </div>
 </li>
